@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pooja R | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <h2 class="logo">Pooja R</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<section id="home" class="section hero">
+    <div class="container hero-box">
+
+        <div class="hero-text">
+            <h1>Hi, I'm Pooja 👋</h1>
+            <h3>Fresher | Developer</h3>
+            <p>
+                MCA graduate passionate about backend development and APIs.
+            </p>
+            <a href="Pooja.pdf" download class="btn">Download Resume</a>
+        </div>
+
+        <div class="hero-img">
+            <img src="IMG_0084 (1).JPG" alt="Pooja Photo">
+        </div>
+
+    </div>
+</section>
+
+
+<section id="about" class="section">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>
+            I enjoy building clean and simple web applications and has strong knowledge in Java, Python, SQL and basic full stack projects.
+            I have hand's on experience with Machine Learning projects through my academic Year.
+        </p>
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <div class="container">
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>Java</span>
+            <span>Python</span>
+            <span>SQL</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <div class="container">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <h3>Cardiovascular Disease Prediction by Machine Learning
+            </h3>
+            <p>Built ML models to predict heart disease risk.</p>
+        </div>
+        <div class="card">
+            <h3>Early Stroke prediction by Machine Learning</h3>
+            <p>Evaluated ML models to prevent early stroke using patient data.</p>
+        </div>
+
+        <div class="card">
+            <h3>Online Grocery Store</h3>
+            <p>Full stack app with cart and authentication.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <div class="container">
+        <h2>Contact Me</h2>
+
+        <form id="contact-form">
+            <input type="text" name="user_name" id="user_name" placeholder="Your Name" required>
+            <input type="email" name="user_email" id="user_email" placeholder="Your Email" required>
+            <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" id="send-btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Pooja R</p>
+</footer>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+    emailjs.init("YOUR_PUBLIC_KEY");
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
